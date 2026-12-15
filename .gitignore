@@ -1,0 +1,7 @@
+node_modules/
+# built by `npm run build` (and before publishing)
+dist/
+*.log
+*.tgz
+.DS_Store
+Thumbs.db

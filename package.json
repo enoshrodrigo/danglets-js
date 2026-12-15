@@ -1,0 +1,53 @@
+{
+  "name": "danglets",
+  "version": "0.1.0",
+  "description": "Little buddies that hang out on your web page: they swing from a thread, walk, chat, get thrown around and hold up your reminders.",
+  "author": "Enosh Rodrigo (https://github.com/enoshrodrigo)",
+  "license": "MIT",
+  "homepage": "https://danglets.enagames.site",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enoshrodrigo/danglets-js.git"
+  },
+  "keywords": [
+    "desktop-pet",
+    "web-pet",
+    "mascot",
+    "characters",
+    "canvas",
+    "animation",
+    "reminders",
+    "fun"
+  ],
+  "type": "module",
+  "main": "./dist/danglets.cjs",
+  "module": "./dist/danglets.mjs",
+  "types": "./types/index.d.ts",
+  "unpkg": "./dist/danglets.js",
+  "jsdelivr": "./dist/danglets.js",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./dist/danglets.mjs",
+      "require": "./dist/danglets.cjs",
+      "default": "./dist/danglets.mjs"
+    },
+    "./script": "./dist/danglets.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test \"test/*.test.mjs\"",
+    "prepublishOnly": "npm test"
+  }
+}
