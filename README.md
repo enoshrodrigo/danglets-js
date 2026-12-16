@@ -4,6 +4,8 @@ Little buddies that hang out on your web page. They hang from a thread, swing, w
 
 The same buddies as the [Danglets desktop app](https://danglets.enagames.site), for any web page. No images, no audio files, no dependencies: everything is drawn and played by code.
 
+**[Try it live](https://danglets.enagames.site/web/)**: change a buddy in the playground and copy the code for it.
+
 ![Buddies on a page: one hanging over the whole page holding a reminder sign, two inside a box](docs/demo.png)
 
 ## Install
